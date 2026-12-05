@@ -1,0 +1,217 @@
+[
+  {
+    "id": "gratitude-comics",
+    "type": "만화",
+    "title": "감사할 때 나는…",
+    "subtitle": "리지의 감사일기 · 코미의 감사헌금 · 베니의 감사고백",
+    "writer": "김동국",
+    "illustrator": "김유겸",
+    "pageCount": 4,
+    "cover": "assets/img/comics/gratitude-01.webp",
+    "description": "일상 속 작은 감사를 일기와 헌금, 그리고 따뜻한 선물로 표현하는 친구들의 4컷 성품만화 3편",
+    "discussionSlot": null,
+    "pages": [
+      {
+        "page": 1,
+        "src": "assets/img/comics/gratitude-01.webp",
+        "thumb": "assets/img/comics/thumbs/gratitude-01.webp",
+        "alt": "성품만화 「감사할 때 나는…」 표지: 수첩을 든 리지, 헌금을 넣는 코미, 선물을 준비한 베니",
+        "transcript": "감사할 때 나는…\n글. 김동국 / 그림. 김유겸"
+      },
+      {
+        "page": 2,
+        "src": "assets/img/comics/gratitude-02.webp",
+        "thumb": "assets/img/comics/thumbs/gratitude-02.webp",
+        "alt": "「리지의 감사일기」: 리지가 매일 밤 감사노트에 감사한 일 3가지를 적고, 이를 본 다이아도 감사노트를 쓰기 시작해요.",
+        "transcript": "[리지의 감사일기]\n(1컷) 리지가 수첩에 무언가 적고 있어요.\n(2컷) 다이아: “리지야, 뭘 그렇게 적고 있어?”\n(3컷) 리지: “이건 내 감사노트야, 매일 밤 감사한 일 3가지를 적는단다.” / 다이아: “대단하다.”\n(4컷) 집에 돌아온 다이아가 감사노트를 쓰고 있어요. / 다이아: “이제 나도 매일 감사한 일 3가지씩 적어볼 거야.”"
+      },
+      {
+        "page": 3,
+        "src": "assets/img/comics/gratitude-03.webp",
+        "thumb": "assets/img/comics/thumbs/gratitude-03.webp",
+        "alt": "「코미의 감사헌금」: 코미가 지폐를 빳빳하게 다려 감사헌금을 준비하는 모습에 감동한 플라도 감사헌금을 준비해요.",
+        "transcript": "[코미의 감사헌금]\n(1컷) 코미가 다림질을 하고 있어요. 무얼 다리는 걸까요?\n(2컷) 플라: “코미, 뭘 그렇게 다리는 거야?”\n(3컷) 코미: “이건 감사헌금이야. 난 감사할 때, 빳빳하게 다려서 정성껏 헌금하거든.” / 플라: “하나님이 코미 헌금을 정말 기뻐 받으시겠구나.”\n(4컷) 코미를 만나고 온 플라가 감사한 마음을 담아 감사헌금을 준비해요. / 플라: “하나님, 저도 감사해요.”"
+      },
+      {
+        "page": 4,
+        "src": "assets/img/comics/gratitude-04.webp",
+        "thumb": "assets/img/comics/thumbs/gratitude-04.webp",
+        "alt": "「베니의 감사고백」: 숙제를 도와준 친구에게 작은 선물을 건넨 베니를 보고 친구도 엘라에게 감사의 선물을 전해요.",
+        "transcript": "[베니의 감사고백]\n(1컷) 친구: “베니, 손에 든 게 뭐야?”\n(2컷) 베니: “어제 내 숙제를 도와줘서 고마웠어. 작은 선물을 주고 싶어서 가져왔어.” / 친구: “저… 정말?”\n(3컷) 친구: “베니, 고마워, 당연한 일인데 선물까지 주다니, 정말 감사해.” / 베니: “감사한 마음을 꼭 표현하고 싶었거든.”\n(4컷) 친구: “엘라, 어제 가방 들어줘서 고마웠어. 작은 선물 받아줄래?” / 엘라: “고마워, 선물까지 받을 줄은 몰랐어.” / 친구: “감사는 표현하는 거래. 정말 고마워.”"
+      }
+    ]
+  },
+  {
+    "id": "sonyangwon-story",
+    "type": "동화",
+    "title": "손양원 목사의 감사",
+    "subtitle": "사랑의 원자탄 손양원 목사님 이야기",
+    "writer": "김동국",
+    "illustrator": "정사라",
+    "pageCount": 22,
+    "cover": "assets/img/story/sonyangwon-02.webp",
+    "description": "도무지 감사할 수 없는 순간에도 하나님께 감사하며 용서와 사랑의 기적을 이룬 손양원 목사님의 동화",
+    "discussionSlot": {
+      "enabled": true,
+      "title": "함께 이야기해봐요",
+      "placeholder": "편집 제안 영역: 동화를 읽고 아이와 함께 나눌 대화 질문을 data/comics.json의 discussionSlot.questions 배열에 추가할 수 있습니다.",
+      "questions": []
+    },
+    "pages": [
+      {
+        "page": 1,
+        "src": "assets/img/story/sonyangwon-01.webp",
+        "thumb": "assets/img/story/thumbs/sonyangwon-01.webp",
+        "alt": "‘두 아들의 순교를 감사하며 1만원 손양원’이라고 적힌 감사헌금 봉투 속표지",
+        "transcript": "두 아들의 순교를 감사하며 1만원 손양원"
+      },
+      {
+        "page": 2,
+        "src": "assets/img/story/sonyangwon-02.webp",
+        "thumb": "assets/img/story/thumbs/sonyangwon-02.webp",
+        "alt": "동화 「손양원 목사의 감사」 표지: 푸른 구름 위에서 따뜻하게 웃고 있는 손양원 목사님",
+        "transcript": "손양원 목사의 감사\n글. 김동국 / 그림. 정사라"
+      },
+      {
+        "page": 3,
+        "src": "assets/img/story/sonyangwon-03.webp",
+        "thumb": "assets/img/story/thumbs/sonyangwon-03.webp",
+        "alt": "종탑이 있는 여수 애양원 교회의 모습",
+        "transcript": "지금으로부터 100년 전 이야기예요.\n애양원에는 전국에서 몰려든 수백 명의 한센병 환자들이 모여 살았지요."
+      },
+      {
+        "page": 4,
+        "src": "assets/img/story/sonyangwon-04.webp",
+        "thumb": "assets/img/story/thumbs/sonyangwon-04.webp",
+        "alt": "여수 애양원 건물 일러스트",
+        "transcript": "전라도 여수에 애양원이라는 곳이 있어요."
+      },
+      {
+        "page": 5,
+        "src": "assets/img/story/sonyangwon-05.webp",
+        "thumb": "assets/img/story/thumbs/sonyangwon-05.webp",
+        "alt": "액자 속에 담긴 안경 쓴 손양원 목사님 초상화",
+        "transcript": "손양원 목사"
+      },
+      {
+        "page": 6,
+        "src": "assets/img/story/sonyangwon-06.webp",
+        "thumb": "assets/img/story/thumbs/sonyangwon-06.webp",
+        "alt": "‘사랑의 원자탄’ 손양원 목사님을 소개하는 본문 페이지",
+        "transcript": "손양원 목사는 한센병 환자들을 무척이나 사랑했어요.\n그는 누구보다 한센병 환자들을 사랑한 사람이었어요.\n애양원 교회를 섬기며 죽는 날까지 한센병 환자들과 함께 지냈어요.\n사람들은 그를 가리켜 ‘사랑의 원자탄’이라고 불렀어요."
+      },
+      {
+        "page": 7,
+        "src": "assets/img/story/sonyangwon-07.webp",
+        "thumb": "assets/img/story/thumbs/sonyangwon-07.webp",
+        "alt": "한센병 환자들에게 천사 같은 존재였던 손양원 목사님 이야기 본문",
+        "transcript": "한센병 환자들에게 손양원 목사는 천사 같은 존재였어요.\n코가 뭉그러지고, 손가락이 잘려져 나간 한센병 환자들은 가족에게조차 버림받았어요.\n여수에 있는 애양원 말고는 그들을 받아주는 곳이 거의 없을 정도였어요."
+      },
+      {
+        "page": 8,
+        "src": "assets/img/story/sonyangwon-08.webp",
+        "thumb": "assets/img/story/thumbs/sonyangwon-08.webp",
+        "alt": "사람들에게 쫓겨나고 외롭게 벽에 기대어 앉아 있는 한센병 환자의 모습",
+        "transcript": "(일러스트) 사람들에게 외면당해 슬픔에 잠긴 한센병 환자의 모습"
+      },
+      {
+        "page": 9,
+        "src": "assets/img/story/sonyangwon-09.webp",
+        "thumb": "assets/img/story/thumbs/sonyangwon-09.webp",
+        "alt": "무릎을 꿇고 눈물 흘리는 한센병 환자의 손을 따뜻하게 잡아주는 손양원 목사님",
+        "transcript": "손양원 목사는 그들을 외면하지 않았어요."
+      },
+      {
+        "page": 10,
+        "src": "assets/img/story/sonyangwon-10.webp",
+        "thumb": "assets/img/story/thumbs/sonyangwon-10.webp",
+        "alt": "누워 있는 한센병 환자 곁에 앉아 정성껏 돌보는 손양원 목사님",
+        "transcript": "가족조차 버린 그들과 함께 먹고 잤어요.\n그는 죽는 날까지 한센병 환자들을 돌보았지요."
+      },
+      {
+        "page": 11,
+        "src": "assets/img/story/sonyangwon-11.webp",
+        "thumb": "assets/img/story/thumbs/sonyangwon-11.webp",
+        "alt": "교복을 입은 손양원 목사님의 두 아들 동인이와 동신이의 초상",
+        "transcript": "(일러스트) 교복을 입은 큰아들 동인이와 작은아들 동신이의 사진"
+      },
+      {
+        "page": 12,
+        "src": "assets/img/story/sonyangwon-12.webp",
+        "thumb": "assets/img/story/thumbs/sonyangwon-12.webp",
+        "alt": "두 아들 동인이와 동신이를 소개하는 본문 페이지",
+        "transcript": "손양원 목사에게는 사랑스런 두 아들이 있었어요.\n큰 아들은 동인, 작은 아들은 동신이었어요.\n동인이와 동신이는 아버지를 닮아 하나님을 사랑하는 청년으로 자랐어요."
+      },
+      {
+        "page": 13,
+        "src": "assets/img/story/sonyangwon-13.webp",
+        "thumb": "assets/img/story/thumbs/sonyangwon-13.webp",
+        "alt": "총을 겨누고 있는 안재선의 모습",
+        "transcript": "안재선"
+      },
+      {
+        "page": 14,
+        "src": "assets/img/story/sonyangwon-14.webp",
+        "thumb": "assets/img/story/thumbs/sonyangwon-14.webp",
+        "alt": "총소리와 함께 두 아들이 순교한 비극적인 순간",
+        "transcript": "어느 날이었어요. 동인이의 친구 재선이가 사람들을 죽였어요.\n“예수를 따르는 이들을 살려둘 순 없어.”\n재선이는 예수를 믿는 사람들에게 총을 쏘아 죽였지요.\n그날, 동인이와 동신이도 재선이의 총에 맞아 죽었답니다. (탕!)"
+      },
+      {
+        "page": 15,
+        "src": "assets/img/story/sonyangwon-15.webp",
+        "thumb": "assets/img/story/thumbs/sonyangwon-15.webp",
+        "alt": "강단에서 예배를 인도하는 손양원 목사님과 눈물을 흘리는 사람들",
+        "transcript": "두 아들이 순교를 당하던 날, 아버지 손양원 목사는 예배를 드리고 있었어요.\n예배를 인도하던 손양원 목사에게 누군가 두 아들의 소식을 전했지요."
+      },
+      {
+        "page": 16,
+        "src": "assets/img/story/sonyangwon-16.webp",
+        "thumb": "assets/img/story/thumbs/sonyangwon-16.webp",
+        "alt": "두 아들의 사진과 시신 앞에서 예배를 멈추지 않는 장면",
+        "transcript": "손양원 목사는 그 소식을 전해 듣고서도 예배를 멈추지 않았어요."
+      },
+      {
+        "page": 17,
+        "src": "assets/img/story/sonyangwon-17.webp",
+        "thumb": "assets/img/story/thumbs/sonyangwon-17.webp",
+        "alt": "깊은 슬픔 속에서도 헌금함에 감사헌금을 넣는 손양원 목사님",
+        "transcript": "손양원 목사는 감사헌금 봉투에 감사제목을 썼어요."
+      },
+      {
+        "page": 18,
+        "src": "assets/img/story/sonyangwon-18.webp",
+        "thumb": "assets/img/story/thumbs/sonyangwon-18.webp",
+        "alt": "‘두 아들의 순교를 감사하며 1만원 손양원’이라고 적힌 봉투를 쥔 손",
+        "transcript": "“두 아들의 순교를 감사하며 1만원. 손양원”"
+      },
+      {
+        "page": 19,
+        "src": "assets/img/story/sonyangwon-19.webp",
+        "thumb": "assets/img/story/thumbs/sonyangwon-19.webp",
+        "alt": "두 손을 모으고 기도하는 손양원 목사님",
+        "transcript": "(일러스트) 두 손을 모아 기도하는 손양원 목사님"
+      },
+      {
+        "page": 20,
+        "src": "assets/img/story/sonyangwon-20.webp",
+        "thumb": "assets/img/story/thumbs/sonyangwon-20.webp",
+        "alt": "원수를 용서하고 아들로 삼게 해달라는 손양원 목사님의 감사기도 본문",
+        "transcript": "감사헌금을 드린 뒤 이번에는 감사기도를 드렸어요.\n“하나님, 두 아들을 천국으로 데려가셨다고 믿기에 감사해요.\n내 아들을 죽인 그 사람을 용서하게 해주세요.\n아무 것도 몰라서 그랬을 텐데,\n이제 제가 그를 사랑하며 아들로 삼게 해주세요.”"
+      },
+      {
+        "page": 21,
+        "src": "assets/img/story/sonyangwon-21.webp",
+        "thumb": "assets/img/story/thumbs/sonyangwon-21.webp",
+        "alt": "감사가 낳은 용서와 변화의 기적을 전하는 마지막 본문",
+        "transcript": "도무지 감사할 수 없는 순간, 손양원 목사는 감사했어요.\n감사는 기적을 낳아요. 어떤 기적이 일어났냐고요?\n손양원 목사는 두 아들을 죽인 재선이를 아들 삼았어요.\n가는 곳마다 재선이를 데리고 다녔어요.\n재선이는 아버지를 따라 변화되었지요.\n사랑의 원자탄 손양원 목사는 한국교회가 가장 사랑하는 목사가 되었답니다."
+      },
+      {
+        "page": 22,
+        "src": "assets/img/story/sonyangwon-22.webp",
+        "thumb": "assets/img/story/thumbs/sonyangwon-22.webp",
+        "alt": "감동의 눈물을 흘리는 안재선의 어깨에 다정히 손을 올린 손양원 목사님",
+        "transcript": "(일러스트) 재선의 어깨를 감싸며 함께 미소 짓는 손양원 목사님"
+      }
+    ]
+  }
+]

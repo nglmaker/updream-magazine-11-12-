@@ -1,0 +1,90 @@
+{
+  "magazineTitle": "UP-DREAM MAGAZINE",
+  "academyName": "대영드림아카데미",
+  "issueLabel": "2026년 11–12월호",
+  "footerText": "DAEYOUNG DREAM ACADEMY 2026 UP-DREAM MAGAZINE | NOV–DEC",
+  "monthlyQuote": {
+    "label": "이번 달 감사 한 줄",
+    "text": "마음속에 품은 감사는 겉으로 꼭 표현해야 비로소 누군가의 삶에 가닿습니다.",
+    "source": "01 프롤로그 「감사를 표현합시다」 중에서"
+  },
+  "sequence": [
+    {
+      "id": "01-prologue",
+      "cornerNumber": "01",
+      "cornerName": "프롤로그",
+      "title": "감사를 표현합시다",
+      "author": "원장 김동국 목사",
+      "route": "#/prologue",
+      "summary": "여수 애양원교회에서 만난 장로님의 굽은 손과 따뜻한 편지가 전해 준 감사의 기적",
+      "thumb": "assets/img/columns/01-prologue-letter.webp",
+      "pages": "p.1"
+    },
+    {
+      "id": "02-person",
+      "cornerNumber": "02",
+      "cornerName": "성품인물칼럼",
+      "title": "“감사로 운명을 바꾸다” – 기업인, 다케다 와헤이",
+      "author": "원장 김동국 목사",
+      "route": "#/person/takeda-wahei",
+      "summary": "하루 3,000번 감사를 고백하고 이웃에게 감사거리를 선물한 다케다 와헤이 회장의 이야기",
+      "thumb": "assets/img/columns/02-person-takeda.webp",
+      "pages": "p.2–3"
+    },
+    {
+      "id": "03-parenting",
+      "cornerNumber": "03",
+      "cornerName": "부모교육칼럼",
+      "title": "아는 대로 양육할 수만 있다면",
+      "author": "원목 박요셉 목사",
+      "route": "#/columns/03-parenting",
+      "summary": "장 자크 루소의 『에밀』을 통해 돌아보는 지식과 실천, 가정과 아카데미가 함께하는 양육",
+      "thumb": "",
+      "pages": "p.4–5"
+    },
+    {
+      "id": "04-art",
+      "cornerNumber": "04",
+      "cornerName": "명화이야기",
+      "title": "앨버트 비어슈타트, <하구에서> & 피터 브뤼겔, <아이들의 놀이>",
+      "author": "원장 김동국 목사",
+      "route": "#/columns/04-art",
+      "summary": "하나님이 지으신 웅장한 자연과 어두운 시대 속 천진난만한 아이들의 소망을 담은 명화 산책",
+      "thumb": "assets/img/columns/04-art-saco.webp",
+      "pages": "p.6–7"
+    },
+    {
+      "id": "05-book",
+      "cornerNumber": "05",
+      "cornerName": "책소개",
+      "title": "기꺼이, 환대",
+      "author": "김동국 목사",
+      "route": "#/columns/05-book",
+      "summary": "있는 모습 그대로 받아들이고 곁에 머물러 주는 사랑, 가정과 공동체가 누리는 환대의 은혜",
+      "thumb": "assets/img/columns/05-book-hospitality.webp",
+      "pages": "p.8–9"
+    },
+    {
+      "id": "06-comics",
+      "cornerNumber": "06",
+      "cornerName": "성품만화·동화",
+      "title": "「감사할 때 나는…」 & 「손양원 목사의 감사」",
+      "author": "글. 김동국 · 그림. 김유겸 / 정사라",
+      "route": "#/comics",
+      "summary": "네 컷 성품만화 3편과 사랑의 원자탄 손양원 목사의 감사 이야기를 한 장씩 넘겨보는 뷰어",
+      "thumb": "assets/img/comics/thumbs/gratitude-01.webp",
+      "pages": "p.10–35"
+    },
+    {
+      "id": "07-worship",
+      "cornerNumber": "07",
+      "cornerName": "가정예배지",
+      "title": "11월 1주 ~ 12월 4주 가정예배지 (총 8회)",
+      "author": "대영드림아카데미",
+      "route": "#/worship",
+      "summary": "온 가족이 말씀 읽고 나누며 찬양하고 기도하는 8주간의 따뜻한 가정예배 가이드",
+      "thumb": "",
+      "pages": "p.36–51"
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>편집자 에디터 | UP-DREAM MAGAZINE</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/common/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="assets/css/editor.css">
+</head>
+<body>
+  <header class="ed-header">
+    <div class="ed-header__inner">
+      <div class="ed-brand">
+        <a href="index.html" class="ed-back-link" title="매거진 사이트로 이동">← 매거진</a>
+        <div>
+          <h1 class="ed-brand__title">UP-DREAM 편집자 에디터</h1>
+          <p class="ed-brand__sub">대영드림아카데미 성품매거진 · 코드 없이 바로 수정·저장</p>
+        </div>
+      </div>
+
+      <div class="ed-actions">
+        <span id="ed-status" class="ed-status" aria-live="polite">불러오는 중…</span>
+        <button type="button" id="btn-preview" class="ed-btn ed-btn--outline">👁️ 사이트 미리보기</button>
+        <button type="button" id="btn-save-dir" class="ed-btn ed-btn--primary" title="Chrome/Edge에서 data 폴더를 선택해 5개 파일을 한 번에 덮어쓰기 저장합니다">📂 폴더에 바로 저장</button>
+        <button type="button" id="btn-export" class="ed-btn ed-btn--coral">💾 파일 다운로드</button>
+        <button type="button" id="btn-import" class="ed-btn ed-btn--ghost">📥 불러오기</button>
+        <button type="button" id="btn-help" class="ed-btn ed-btn--ghost">❓ 안내</button>
+      </div>
+    </div>
+
+    <div id="draft-banner" class="ed-draft-banner" hidden>
+      <span>💡 이전에 수정하던 임시저장본이 열려 있습니다.</span>
+      <button type="button" id="btn-reset-original" class="ed-btn ed-btn--xs ed-btn--outline">원본 데이터로 초기화</button>
+    </div>
+
+    <nav class="ed-tabs" role="tablist" aria-label="편집 영역 선택">
+      <button type="button" class="ed-tab is-active" data-tab="meta" role="tab" aria-selected="true">🏠 기본 정보 · 표지</button>
+      <button type="button" class="ed-tab" data-tab="columns" role="tab" aria-selected="false">📝 칼럼 (01–05)</button>
+      <button type="button" class="ed-tab" data-tab="comics" role="tab" aria-selected="false">🎨 만화 · 동화 (06)</button>
+      <button type="button" class="ed-tab" data-tab="worship" role="tab" aria-selected="false">📖 가정예배지 (07)</button>
+    </nav>
+  </header>
+
+  <main id="editor-workspace" class="ed-main">
+    <div class="ed-loading">데이터를 불러오는 중입니다…</div>
+  </main>
+
+  <!-- 파일 다운로드 / 내보내기 모달 -->
+  <div id="modal-export" class="ed-modal" role="dialog" aria-modal="true" aria-labelledby="export-title" hidden>
+    <div class="ed-modal__backdrop" data-close-modal></div>
+    <div class="ed-modal__card">
+      <div class="ed-modal__head">
+        <h2 id="export-title">💾 수정한 데이터 파일 저장하기</h2>
+        <button type="button" class="ed-icon-btn" data-close-modal aria-label="닫기">✕</button>
+      </div>
+      <div class="ed-modal__body">
+        <p class="ed-note">
+          다운로드한 파일들을 <code>updream-magazine/data/</code> 폴더 안에 덮어씌운 뒤,
+          폴더째로 Netlify 또는 GitHub Pages에 다시 올리면 사이트에 바로 반영됩니다.
+        </p>
+
+        <div class="ed-export-grid">
+          <button type="button" class="ed-export-item" data-dl="meta">
+            <strong>meta.json</strong>
+            <span>표지 · 호수 · 감사 한 줄 · 목차</span>
+          </button>
+          <button type="button" class="ed-export-item" data-dl="columns">
+            <strong>columns.json</strong>
+            <span>01~05 프롤로그 · 칼럼 · 명화 · 책소개</span>
+          </button>
+          <button type="button" class="ed-export-item" data-dl="comics">
+            <strong>comics.json</strong>
+            <span>06 만화 · 동화 · 대사 · 대화 질문</span>
+          </button>
+          <button type="button" class="ed-export-item" data-dl="worship">
+            <strong>worship.json</strong>
+            <span>07 가정예배지 8주 · 찬양 링크</span>
+          </button>
+          <button type="button" class="ed-export-item" data-dl="fallback">
+            <strong>fallback-data.js</strong>
+            <span>PC에서 index.html 더블클릭 열람용</span>
+          </button>
+        </div>
+
+        <div class="ed-modal__footer-actions">
+          <button type="button" id="btn-dl-all" class="ed-btn ed-btn--primary">📦 data 파일 5개 모두 내려받기</button>
+          <button type="button" id="btn-dl-backup" class="ed-btn ed-btn--outline">🗂️ 통합 백업(.json) 저장</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 불러오기 모달 -->
+  <div id="modal-import" class="ed-modal" role="dialog" aria-modal="true" aria-labelledby="import-title" hidden>
+    <div class="ed-modal__backdrop" data-close-modal></div>
+    <div class="ed-modal__card">
+      <div class="ed-modal__head">
+        <h2 id="import-title">📥 기존 파일 / 백업 불러오기</h2>
+        <button type="button" class="ed-icon-btn" data-close-modal aria-label="닫기">✕</button>
+      </div>
+      <div class="ed-modal__body">
+        <p class="ed-note">
+          이전에 저장한 <strong>통합 백업 JSON</strong>이나 개별 파일(<code>meta.json</code>, <code>columns.json</code>, <code>comics.json</code>, <code>worship.json</code>)을 선택해 불러올 수 있습니다.
+        </p>
+        <label class="ed-file-drop">
+          <input type="file" id="import-file-input" accept=".json,application/json">
+          <span>📄 JSON 파일 선택하기 (클릭)</span>
+        </label>
+        <div class="ed-modal__footer-actions" style="margin-top:16px;">
+          <button type="button" id="btn-modal-reset" class="ed-btn ed-btn--danger">↺ 사이트 원본 데이터로 초기화</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 사용 안내 모달 -->
+  <div id="modal-help" class="ed-modal" role="dialog" aria-modal="true" aria-labelledby="help-title" hidden>
+    <div class="ed-modal__backdrop" data-close-modal></div>
+    <div class="ed-modal__card">
+      <div class="ed-modal__head">
+        <h2 id="help-title">❓ 초보자 편집 안내 (3단계)</h2>
+        <button type="button" class="ed-icon-btn" data-close-modal aria-label="닫기">✕</button>
+      </div>
+      <div class="ed-modal__body ed-help-steps">
+        <div class="ed-step">
+          <span class="ed-step__num">1</span>
+          <div>
+            <h3>원하는 탭에서 글·링크 수정</h3>
+            <p>상단 탭(기본 정보 / 칼럼 / 만화·동화 / 가정예배지)을 눌러 텍스트, 찬양 유튜브 링크, 새 주차나 새 칼럼을 편하게 수정합니다. 입력하는 즉시 브라우저에 자동 임시저장됩니다.</p>
+          </div>
+        </div>
+        <div class="ed-step">
+          <span class="ed-step__num">2</span>
+          <div>
+            <h3>👁️ 사이트 미리보기로 화면 확인</h3>
+            <p>상단의 <strong>사이트 미리보기</strong> 버튼을 누르면 수정한 내용이 실제 매거진 디자인에 어떻게 보이는지 새 창에서 바로 확인할 수 있습니다.</p>
+          </div>
+        </div>
+        <div class="ed-step">
+          <span class="ed-step__num">3</span>
+          <div>
+            <h3>저장 후 폴더째 다시 배포</h3>
+            <p><strong>Chrome·Edge</strong>에서는 <strong>📂 폴더에 바로 저장</strong>을 눌러 <code>updream-magazine/data</code> 폴더를 선택하면 5개 파일이 한 번에 저장됩니다. (또는 <strong>💾 파일 다운로드</strong>로 받아 <code>data</code> 폴더에 덮어쓰기) 그다음 폴더째 Netlify Drop이나 GitHub Pages에 올리면 끝납니다!</p>
+          </div>
+        </div>
+        <div class="ed-tip-box">
+          <strong>이미지 추가 팁:</strong> 새 사진이나 명화를 넣을 때는 이미지 파일을 <code>assets/img/columns/</code> 폴더에 먼저 넣어두고, 에디터 이미지 경로 칸에 <code>assets/img/columns/파일이름.webp</code>(또는 <code>.jpg</code>, <code>.png</code>)라고 적으면 됩니다.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="ed-toast" class="ed-toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="data/fallback-data.js" defer></script>
+  <script src="assets/js/editor.js" defer></script>
+</body>
+</html>

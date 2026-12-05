@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" fill="none" preserveAspectRatio="xMidYMin slice">
+  <defs>
+    <linearGradient id="pineG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1F5548"/>
+      <stop offset="100%" stop-color="#357A67"/>
+    </linearGradient>
+    <linearGradient id="goldG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2C86B"/>
+      <stop offset="100%" stop-color="#C88B2B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Subtle hanging garland wire -->
+  <path d="M0 14 Q 300 54 600 18 Q 900 54 1200 14" stroke="#B7C9C3" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.65"/>
+
+  <!-- Left snow-dusted pine bough -->
+  <g opacity="0.92">
+    <path d="M-10 8 C 80 12, 165 24, 260 52" stroke="#5A4234" stroke-width="4" stroke-linecap="round"/>
+    <!-- Pine needles -->
+    <g stroke="url(#pineG)" stroke-width="3.2" stroke-linecap="round">
+      <path d="M22 10 L4 34 M22 10 L34 38 M52 13 L30 42 M52 13 L68 42"/>
+      <path d="M88 18 L66 48 M88 18 L106 46 M124 24 L104 54 M124 24 L144 50"/>
+      <path d="M162 32 L144 62 M162 32 L186 56 M202 41 L188 68 M202 41 L226 60"/>
+      <path d="M236 48 L228 70 M236 48 L266 56"/>
+    </g>
+    <!-- Soft snow caps on needles -->
+    <path d="M18 11 Q 44 6 70 15 Q 108 15 144 27 Q 186 30 228 45" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" opacity="0.88"/>
+    <!-- Holly berries -->
+    <circle cx="96" cy="28" r="5.5" fill="#B83B35"/>
+    <circle cx="107" cy="24" r="4.8" fill="#D14A43"/>
+    <circle cx="103" cy="34" r="4.5" fill="#9E2E29"/>
+    <circle cx="94" cy="26" r="1.5" fill="#FFD9D6"/>
+    <circle cx="188" cy="44" r="5" fill="#B83B35"/>
+    <circle cx="198" cy="40" r="4.2" fill="#D14A43"/>
+    <circle cx="186" cy="42" r="1.3" fill="#FFD9D6"/>
+  </g>
+
+  <!-- Right mirrored snow-dusted pine bough -->
+  <g transform="translate(1200,0) scale(-1,1)" opacity="0.92">
+    <path d="M-10 8 C 80 12, 165 24, 260 52" stroke="#5A4234" stroke-width="4" stroke-linecap="round"/>
+    <g stroke="url(#pineG)" stroke-width="3.2" stroke-linecap="round">
+      <path d="M22 10 L4 34 M22 10 L34 38 M52 13 L30 42 M52 13 L68 42"/>
+      <path d="M88 18 L66 48 M88 18 L106 46 M124 24 L104 54 M124 24 L144 50"/>
+      <path d="M162 32 L144 62 M162 32 L186 56 M202 41 L188 68 M202 41 L226 60"/>
+      <path d="M236 48 L228 70 M236 48 L266 56"/>
+    </g>
+    <path d="M18 11 Q 44 6 70 15 Q 108 15 144 27 Q 186 30 228 45" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" opacity="0.88"/>
+    <circle cx="96" cy="28" r="5.5" fill="#B83B35"/>
+    <circle cx="107" cy="24" r="4.8" fill="#D14A43"/>
+    <circle cx="103" cy="34" r="4.5" fill="#9E2E29"/>
+    <circle cx="94" cy="26" r="1.5" fill="#FFD9D6"/>
+    <circle cx="188" cy="44" r="5" fill="#B83B35"/>
+    <circle cx="198" cy="40" r="4.2" fill="#D14A43"/>
+    <circle cx="186" cy="42" r="1.3" fill="#FFD9D6"/>
+  </g>
+
+  <!-- Hanging warm golden stars -->
+  <g>
+    <line x1="330" y1="32" x2="330" y2="66" stroke="#D9A441" stroke-width="1.3" opacity="0.7"/>
+    <path d="M330 58 L333.5 65.5 L341.5 66.5 L335.5 72 L337 80 L330 76 L323 80 L324.5 72 L318.5 66.5 L326.5 65.5 Z" fill="url(#goldG)"/>
+
+    <line x1="600" y1="18" x2="600" y2="54" stroke="#D9A441" stroke-width="1.4" opacity="0.75"/>
+    <path d="M600 44 L604.2 53 L614 54.3 L606.8 61 L608.5 70.5 L600 65.8 L591.5 70.5 L593.2 61 L586 54.3 L595.8 53 Z" fill="url(#goldG)"/>
+
+    <line x1="870" y1="32" x2="870" y2="66" stroke="#D9A441" stroke-width="1.3" opacity="0.7"/>
+    <path d="M870 58 L873.5 65.5 L881.5 66.5 L875.5 72 L877 80 L870 76 L863 80 L864.5 72 L858.5 66.5 L866.5 65.5 Z" fill="url(#goldG)"/>
+  </g>
+
+  <!-- Delicate snowflakes across top -->
+  <g stroke="#8FB2C9" stroke-width="1.6" stroke-linecap="round" opacity="0.75">
+    <g transform="translate(460,42)">
+      <line x1="-10" y1="0" x2="10" y2="0"/><line x1="0" y1="-10" x2="0" y2="10"/>
+      <line x1="-7" y1="-7" x2="7" y2="7"/><line x1="7" y1="-7" x2="-7" y2="7"/>
+    </g>
+    <g transform="translate(740,44)">
+      <line x1="-10" y1="0" x2="10" y2="0"/><line x1="0" y1="-10" x2="0" y2="10"/>
+      <line x1="-7" y1="-7" x2="7" y2="7"/><line x1="7" y1="-7" x2="-7" y2="7"/>
+    </g>
+    <g transform="translate(275,86) scale(0.75)">
+      <line x1="-10" y1="0" x2="10" y2="0"/><line x1="0" y1="-10" x2="0" y2="10"/>
+      <line x1="-7" y1="-7" x2="7" y2="7"/><line x1="7" y1="-7" x2="-7" y2="7"/>
+    </g>
+    <g transform="translate(925,84) scale(0.75)">
+      <line x1="-10" y1="0" x2="10" y2="0"/><line x1="0" y1="-10" x2="0" y2="10"/>
+      <line x1="-7" y1="-7" x2="7" y2="7"/><line x1="7" y1="-7" x2="-7" y2="7"/>
+    </g>
+  </g>
+  <g fill="#B7D0E1" opacity="0.7">
+    <circle cx="395" cy="30" r="3"/><circle cx="525" cy="24" r="2.5"/><circle cx="675" cy="26" r="2.8"/>
+    <circle cx="805" cy="32" r="3"/><circle cx="495" cy="74" r="2.2"/><circle cx="705" cy="76" r="2.2"/>
+  </g>
+</svg>

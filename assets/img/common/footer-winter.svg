@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 185" fill="none" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <linearGradient id="hillBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DCE7F0"/>
+      <stop offset="100%" stop-color="#C8D8E6"/>
+    </linearGradient>
+    <linearGradient id="hillFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAFBFD"/>
+      <stop offset="100%" stop-color="#E7EFF5"/>
+    </linearGradient>
+    <linearGradient id="treeDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#276353"/>
+      <stop offset="100%" stop-color="#194238"/>
+    </linearGradient>
+    <linearGradient id="treeMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3B7F6D"/>
+      <stop offset="100%" stop-color="#24574A"/>
+    </linearGradient>
+    <radialGradient id="winGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFE694" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#F2B84B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Twinkling winter stars & soft snowflakes in sky -->
+  <g fill="#D9A441" opacity="0.85">
+    <path d="M120 26 L122 31 L127 33 L122 35 L120 40 L118 35 L113 33 L118 31 Z"/>
+    <path d="M410 18 L412 23 L417 25 L412 27 L410 32 L408 27 L403 25 L408 23 Z"/>
+    <path d="M780 22 L782 27 L787 29 L782 31 L780 36 L778 31 L773 29 L778 27 Z"/>
+    <path d="M1070 30 L1072 35 L1077 37 L1072 39 L1070 44 L1068 39 L1063 37 L1068 35 Z"/>
+  </g>
+  <g fill="#B4CCE0" opacity="0.7">
+    <circle cx="65" cy="54" r="3"/><circle cx="240" cy="40" r="2.5"/><circle cx="330" cy="62" r="2.2"/>
+    <circle cx="520" cy="36" r="3"/><circle cx="645" cy="52" r="2.5"/><circle cx="885" cy="46" r="2.8"/>
+    <circle cx="980" cy="28" r="2.2"/><circle cx="1145" cy="58" r="3"/>
+  </g>
+
+  <!-- Distant snowy hills -->
+  <path d="M0 132 Q 190 78, 410 116 T 840 108 T 1200 124 L 1200 185 L 0 185 Z" fill="url(#hillBack)"/>
+
+  <!-- Background pine trees (muted frosted pine) -->
+  <g fill="#7FA29A" opacity="0.55">
+    <polygon points="150,74 126,125 174,125"/>
+    <polygon points="182,84 162,126 202,126"/>
+    <polygon points="555,70 532,122 578,122"/>
+    <polygon points="680,78 658,124 702,124"/>
+    <polygon points="995,72 970,124 1020,124"/>
+    <polygon points="1030,86 1010,126 1050,126"/>
+  </g>
+
+  <!-- Cozy cottage 1 (left-center) -->
+  <g transform="translate(260, 82)">
+    <!-- Chimney & gentle smoke -->
+    <rect x="54" y="0" width="11" height="22" rx="2" fill="#8C5142"/>
+    <circle cx="60" cy="-8" r="5" fill="#DCE7F0" opacity="0.75"/>
+    <circle cx="66" cy="-17" r="6.5" fill="#DCE7F0" opacity="0.55"/>
+    <!-- House body -->
+    <rect x="8" y="28" width="66" height="44" rx="3" fill="#F4E6D4" stroke="#CBB59B" stroke-width="1.5"/>
+    <!-- Warm roof with snow cap -->
+    <polygon points="0,32 41,4 82,32" fill="#A6322D"/>
+    <path d="M-2 32 L41 3 L84 32" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Door & glowing windows -->
+    <rect x="33" y="47" width="16" height="25" rx="8" fill="#7D4A34"/>
+    <circle cx="22" cy="47" r="14" fill="url(#winGlow)"/>
+    <circle cx="60" cy="47" r="14" fill="url(#winGlow)"/>
+    <rect x="15" y="40" width="13" height="13" rx="2" fill="#FFD97D" stroke="#8C5142" stroke-width="1.4"/>
+    <rect x="54" y="40" width="13" height="13" rx="2" fill="#FFD97D" stroke="#8C5142" stroke-width="1.4"/>
+  </g>
+
+  <!-- Cozy chapel / cottage 2 (right-center) -->
+  <g transform="translate(815, 76)">
+    <!-- Bell tower / cross -->
+    <rect x="33" y="-6" width="16" height="24" rx="2" fill="#F4E6D4" stroke="#CBB59B" stroke-width="1.4"/>
+    <polygon points="30,-4 41,-18 52,-4" fill="#1F5548"/>
+    <path d="M41 -26 L41 -17 M37 -22 L45 -22" stroke="#D9A441" stroke-width="2" stroke-linecap="round"/>
+    <!-- Body -->
+    <rect x="6" y="28" width="70" height="46" rx="3" fill="#F7ECDF" stroke="#CBB59B" stroke-width="1.5"/>
+    <polygon points="-2,32 41,6 84,32" fill="#255D4F"/>
+    <path d="M-3 32 L41 5 L85 32" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="33" y="49" width="16" height="25" rx="8" fill="#7D4A34"/>
+    <circle cx="21" cy="48" r="13" fill="url(#winGlow)"/>
+    <circle cx="61" cy="48" r="13" fill="url(#winGlow)"/>
+    <rect x="15" y="41" width="12" height="14" rx="6" fill="#FFD97D" stroke="#7D4A34" stroke-width="1.4"/>
+    <rect x="55" y="41" width="12" height="14" rx="6" fill="#FFD97D" stroke="#7D4A34" stroke-width="1.4"/>
+  </g>
+
+  <!-- Front snow hill -->
+  <path d="M0 148 Q 260 116, 560 144 T 1200 138 L 1200 185 L 0 185 Z" fill="url(#hillFront)"/>
+
+  <!-- Foreground snow-dusted pine trees -->
+  <g>
+    <!-- Tree 1 (far left) -->
+    <rect x="68" y="138" width="10" height="22" fill="#634535"/>
+    <polygon points="73,66 42,118 104,118" fill="url(#treeDark)"/>
+    <polygon points="73,90 36,144 110,144" fill="url(#treeDark)"/>
+    <polygon points="73,66 56,94 90,94" fill="#FFFFFF" opacity="0.9"/>
+
+    <!-- Tree 2 -->
+    <rect x="115" y="142" width="8" height="18" fill="#634535"/>
+    <polygon points="119,86 94,126 144,126" fill="url(#treeMid)"/>
+    <polygon points="119,106 90,146 148,146" fill="url(#treeMid)"/>
+    <polygon points="119,86 105,108 133,108" fill="#FFFFFF" opacity="0.9"/>
+
+    <!-- Tree 3 (center-left) -->
+    <rect x="468" y="140" width="9" height="20" fill="#634535"/>
+    <polygon points="472,72 444,120 500,120" fill="url(#treeDark)"/>
+    <polygon points="472,96 438,144 506,144" fill="url(#treeDark)"/>
+    <polygon points="472,72 456,98 488,98" fill="#FFFFFF" opacity="0.9"/>
+
+    <!-- Tree 4 (center) -->
+    <rect x="612" y="144" width="8" height="18" fill="#634535"/>
+    <polygon points="616,92 592,130 640,130" fill="url(#treeMid)"/>
+    <polygon points="616,110 588,148 644,148" fill="url(#treeMid)"/>
+    <polygon points="616,92 603,112 629,112" fill="#FFFFFF" opacity="0.9"/>
+
+    <!-- Tree 5 (right) -->
+    <rect x="945" y="140" width="9" height="20" fill="#634535"/>
+    <polygon points="949,78 920,124 978,124" fill="url(#treeMid)"/>
+    <polygon points="949,100 916,145 982,145" fill="url(#treeMid)"/>
+    <polygon points="949,78 934,102 964,102" fill="#FFFFFF" opacity="0.9"/>
+
+    <!-- Tree 6 (far right) -->
+    <rect x="1110" y="136" width="10" height="24" fill="#634535"/>
+    <polygon points="1115,62 1084,114 1146,114" fill="url(#treeDark)"/>
+    <polygon points="1115,88 1078,142 1152,142" fill="url(#treeDark)"/>
+    <polygon points="1115,62 1098,90 1132,90" fill="#FFFFFF" opacity="0.9"/>
+  </g>
+
+  <!-- Subtle snow bottom blend into footer bar -->
+  <rect x="0" y="176" width="1200" height="10" fill="#1A3330"/>
+</svg>

@@ -1,0 +1,91 @@
+/* 인쇄 및 PDF 저장 전용 스타일 */
+@page {
+  size: A4 portrait;
+  margin: 16mm 14mm;
+}
+
+body {
+  background: #FFFFFF !important;
+  color: #111111 !important;
+  padding-bottom: 0 !important;
+  font-size: 11pt !important;
+  line-height: 1.65 !important;
+}
+
+.site-header,
+.site-footer,
+.bottom-tabbar,
+.mobile-drawer,
+.drawer-backdrop,
+.reading-progress,
+.article-toolbar,
+.worship-controls,
+.week-chips,
+.week-pager,
+.seq-nav,
+.youtube-btn,
+.artwork-card__zoom-hint,
+.viewer-controls,
+.viewer-bottom,
+.viewer-nav-zone,
+.snow-canvas,
+.preview-banner,
+.toast,
+.lightbox {
+  display: none !important;
+}
+
+.site-main {
+  padding: 0 !important;
+}
+
+.container {
+  max-width: 100% !important;
+  padding: 0 !important;
+}
+
+.article-shell,
+.worship-shell,
+.cover-hero {
+  box-shadow: none !important;
+  border: 0 !important;
+  padding: 0 !important;
+  background: #FFFFFF !important;
+}
+
+.article-header,
+.article-body,
+.lead-figure {
+  max-width: 100% !important;
+}
+
+.corner-badge {
+  background: transparent !important;
+  color: #1F5548 !important;
+  border: 1.5px solid #1F5548 !important;
+  padding: 2px 10px !important;
+}
+
+.callout-quote,
+.scripture-box,
+.highlight-lines,
+.verses-card,
+.glossary-card,
+.sharing-item,
+.praise-card,
+.prayer-card,
+.artwork-card {
+  break-inside: avoid;
+  page-break-inside: avoid;
+  box-shadow: none !important;
+}
+
+.glossary-card[open] > *,
+.glossary-card > * {
+  display: block !important;
+}
+
+a {
+  text-decoration: none !important;
+  color: #111111 !important;
+}
